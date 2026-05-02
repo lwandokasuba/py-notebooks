@@ -1,0 +1,8 @@
+name: numpy-tutorial
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11
+  - numpy
+  - jupyter
+  - ipykernel
